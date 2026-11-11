@@ -37,7 +37,7 @@ example FFmpeg); EditAtlas only gives it names, prompts, files and guidance.
 
 | Tool | What it returns |
 |---|---|
-| `search_techniques` | About 10 techniques that match the result you describe, with short descriptions |
+| `search_techniques` | About 10 techniques that match the result you describe, with short descriptions. Forms of one technique, such as a look and its transition, come as one result with the others under `variants` |
 | `get_technique` | The full prompt for one technique, its parameters and whether its FFmpeg command was run |
 | `search_sfx` | Sound effects that match a description, each with a preview and download links |
 | `get_sfx` | One sound effect with its download links, checksum and where to place it |
