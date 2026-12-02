@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "The EditAtlas plugin: the EditAtlas MCP server and its skills",
-    "version": "0.32.0"
+    "version": "0.33.0"
   },
   "plugins": [
     {

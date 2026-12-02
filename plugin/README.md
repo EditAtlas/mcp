@@ -25,7 +25,7 @@ The skills run whole steps on your machine:
   video, when you answer; it stores no personal details.
 - **Skill scripts** are Python and run locally with FFmpeg. They read and write files only in the folders you give
   them. They download what you chose from the library: sound effects from edit.trysometh.ing or the same files from
-  github.com/EditAtlas/sfx, and stock clips, photos or music from Pexels or Pixabay at the links the search gave.
+  github.com/EditAtlas/sfx, and stock clips, photos or music from Pexels, Pixabay or Mixkit at the links the search gave.
 - **transcribe** uses Whisper on your machine. The first time, it asks before it installs faster-whisper (about 300
   MB) and downloads the speech model from Hugging Face. Your audio never leaves your computer.
 - **editable-export** writes a project folder you open at https://edit.trysometh.ing/studio. The studio reads your
@@ -52,7 +52,7 @@ In the Claude apps, add EditAtlas from the plugin directory once it is listed th
 
 ## Version
 
-Skills 0.32.0. The skills' source, with their tests and evaluations, is https://github.com/EditAtlas/skills.
+Skills 0.33.0. The skills' source, with their tests and evaluations, is https://github.com/EditAtlas/skills.
 This folder is built from it by `scripts/build_plugin.py`; change the skills there, not here.
 
 ## License

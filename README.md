@@ -27,8 +27,8 @@ the URL above; there is nothing to build here.
   81 styles (typography, color, rhythm, motion and sound rules that templates can use).
 - **Workflow.** How to run a whole edit, from inspecting the files to delivery, with the structure and pacing for
   each kind of video (talking head, product ad, product or food review, tutorial, vlog, podcast clip and more).
-- **Music and stock media.** Search background music and stock photos or video clips from Pexels and Pixabay, with
-  the author to credit.
+- **Music and stock media.** Search background music and stock photos or video clips from Pexels, Pixabay and
+  Mixkit, with the author or page to credit.
 - **Skills.** Lists the [EditAtlas skills](https://github.com/EditAtlas/skills) that run a whole step on your own
   machine, such as placing sounds on a finished video or making a checked word-level transcript.
 
@@ -50,9 +50,10 @@ example FFmpeg); EditAtlas only gives it names, prompts, files and guidance.
 | `get_template_bundle` | A template with a compatible style and the techniques and sounds it uses |
 | `list_styles` | Styles that match a query |
 | `get_style` | One versioned style and what it is compatible with |
-| `search_music` | Background music tracks with MP3 links |
+| `search_music` | Background music tracks with MP3 links, from the main library or Mixkit |
 | `search_photos` | Stock photos from Pexels or Pixabay |
-| `search_videos` | Stock video clips from Pexels or Pixabay |
+| `search_videos` | Stock video clips from Pexels, Pixabay or Mixkit |
+| `get_video` | The download link of one Mixkit clip, with its license |
 | `send_feedback` | Sends the user's own verdict (worked, partly, failed) on something EditAtlas gave, after they saw the result |
 
 Every tool only reads, except `send_feedback`, which stores the verdict and an optional short note in the user's
