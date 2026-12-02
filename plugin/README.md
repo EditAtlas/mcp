@@ -52,7 +52,7 @@ In the Claude apps, add EditAtlas from the plugin directory once it is listed th
 
 ## Version
 
-Skills 0.33.0. The skills' source, with their tests and evaluations, is https://github.com/EditAtlas/skills.
+Skills 0.34.0. The skills' source, with their tests and evaluations, is https://github.com/EditAtlas/skills.
 This folder is built from it by `scripts/build_plugin.py`; change the skills there, not here.
 
 ## License
