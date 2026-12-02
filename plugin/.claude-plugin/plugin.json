@@ -1,0 +1,23 @@
+{
+  "name": "editatlas",
+  "displayName": "EditAtlas",
+  "version": "0.32.0",
+  "description": "Video editing help for Claude: editing techniques by the result you want, sound effects to download, music and stock footage search, and skills that transcribe, cut talking heads, add sound design, break down a reference video and check a render on your own computer.",
+  "author": {
+    "name": "EditAtlas",
+    "url": "https://edit.trysometh.ing"
+  },
+  "homepage": "https://edit.trysometh.ing",
+  "repository": "https://github.com/EditAtlas/skills",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://edit.trysometh.ing/privacy",
+  "keywords": [
+    "video",
+    "video-editing",
+    "sound-effects",
+    "ffmpeg",
+    "transcription",
+    "mcp"
+  ],
+  "icon": "./logo.png"
+}

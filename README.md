@@ -10,8 +10,10 @@ sound effects you can download, composed templates, visual styles, and a step-by
 - **Registry name:** `ing.trysometh.edit/editatlas`
 - **Website and docs:** https://edit.trysometh.ing (setup for each app and the full tool reference: https://edit.trysometh.ing/mcp in a browser)
 
-This repository describes the server. The server itself runs at the URL above; there is nothing to install or
-build here.
+This repository describes the server, and holds the EditAtlas plugin for Claude in [`plugin/`](./plugin): the
+same server plus the seven [EditAtlas skills](https://github.com/EditAtlas/skills) (transcribe, talking-head-cut,
+sound-design, video-breakdown, video-check, media-picker, editable-export) in one install. The server itself runs at
+the URL above; there is nothing to build here.
 
 ## What it can do
 
@@ -21,8 +23,8 @@ build here.
 - **Sound effects.** 2,302 sound effects, described and searchable by what they sound like (sharp attack, long tail,
   wide stereo), with a preview, a download link, a SHA-256 checksum and a mirror on GitHub
   ([EditAtlas/sfx](https://github.com/EditAtlas/sfx)).
-- **Templates and styles.** 22 versioned templates (composed edits, such as a tip list around a speaker in 9:16) and
-  56 styles (typography, color, rhythm, motion and sound rules that templates can use).
+- **Templates and styles.** 42 versioned templates (composed edits, such as a tip list around a speaker in 9:16) and
+  81 styles (typography, color, rhythm, motion and sound rules that templates can use).
 - **Workflow.** How to run a whole edit, from inspecting the files to delivery, with the structure and pacing for
   each kind of video (talking head, product ad, product or food review, tutorial, vlog, podcast clip and more).
 - **Music and stock media.** Search background music and stock photos or video clips from Pexels and Pixabay, with
@@ -88,6 +90,12 @@ claude mcp add --transport http --scope user EditAtlas https://edit.trysometh.in
 ```
 
 Type `/mcp` inside Claude Code to check the connection.
+
+Or install the plugin, which adds the server and the EditAtlas skills together:
+
+```
+/plugin install editatlas --marketplace EditAtlas/mcp
+```
 
 ### Claude Desktop and claude.ai
 

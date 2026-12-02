@@ -1,0 +1,18 @@
+{
+  "name": "editatlas",
+  "owner": {
+    "name": "EditAtlas",
+    "url": "https://edit.trysometh.ing"
+  },
+  "metadata": {
+    "description": "The EditAtlas plugin: the EditAtlas MCP server and its skills",
+    "version": "0.32.0"
+  },
+  "plugins": [
+    {
+      "name": "editatlas",
+      "source": "./plugin",
+      "description": "Video editing help for Claude: editing techniques by the result you want, sound effects to download, music and stock footage search, and skills that transcribe, cut talking heads, add sound design, break down a reference video and check a render on your own computer."
+    }
+  ]
+}
